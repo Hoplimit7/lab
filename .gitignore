@@ -1,0 +1,29 @@
+# secrets and local config
+config.py
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# data
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
